@@ -1,0 +1,63 @@
+SITE INSTITUCIONAL — DR. ALEXANDRE SANTAANA | MÉTODO DRAS
+VERSÃO LOCAL DE REVISÃO — NÃO PUBLICADA
+
+COMO VISUALIZAR
+1. Extraia o arquivo ZIP mantendo a pasta site_dr_alexandre e a pasta assets.
+2. Abra index.html em um navegador moderno.
+3. Para melhor compatibilidade, execute a pasta com um servidor local simples (ex.: VS Code Live Server).
+4. Não envie esta versão ao GitHub/Vercel até a aprovação final.
+
+ARQUIVOS
+- index.html: estrutura e conteúdo.
+- styles.css: identidade visual, layout, animações e responsividade.
+- script.js: menu mobile, revelações, máquina de escrever, timeline, contadores e balão do WhatsApp.
+- assets/: fotos originais, captura do canal, e-book e seis capas da metodologia.
+
+MATERIAIS APLICADOS
+- Retrato preto e branco na página inicial.
+- Foto do consultório na seção "Do exame ao resultado".
+- Foto com camisa DRAS na seção "O profissional".
+- Captura original do canal do YouTube na seção "Conteúdo e Experiências".
+- Seis capas extraídas do sprite original dos programas fornecido anteriormente.
+- Imagem original do produto digital Exterminadores do Peso.
+
+LINKS E CONTATOS
+- WhatsApp: +55 61 99904-1929
+- Mensagem pré-preenchida: "Olá! Vim pelo site e quero agendar uma avaliação com o Dr. Alexandre."
+- Instagram: https://www.instagram.com/dr.alexandresantaana/
+- YouTube: https://www.youtube.com/@dralexandresantana/featured
+- E-book: https://alexandresantanafitness.kpages.online/?utm_source=site_institucional
+- Crédito: https://site-izabella-iv-comunicacao-site.vercel.app
+
+OBSERVAÇÕES
+- O mapa aponta para a região SHIS/Lago Sul, Brasília, conforme informação disponível; não representa endereço de consultório validado por número/lote.
+- O link do Google abre pesquisa de avaliações do profissional. As cinco estrelas são um convite visual para consultar/avaliar, não uma afirmação de nota média verificada.
+- A timeline usa prazos descritivos, sem inventar duração clínica/comercial.
+- A animação da timeline utiliza GSAP/ScrollTrigger quando a CDN está disponível e mantém o conteúdo legível caso falhe.
+- Verifique os links e dados de contato antes da publicação definitiva.
+
+
+ATUALIZAÇÃO VISUAL (30/11)
+- Faixa infinita com os sete símbolos enviados, logo abaixo da hero.
+- Cards da metodologia reorganizados em sete itens; o símbolo Método DRAS está no card 07.
+- Apenas um CTA de acesso às possibilidades de atendimento.
+- Tilt 3D dos dois cartões de atendimento em dispositivos com mouse, sem movimento em touch/reduced-motion.
+- Aro metálico 3D no bloco final e rodapé; Three.js via CDN fixa. Se o CDN/WebGL não estiver disponível, o conteúdo textual continua acessível.
+- O aro usa renderização limitada a 1.75x (1.5x no celular), pausa fora da área visível e ao ocultar a aba.
+
+
+ATUALIZAÇÕES DE 02/12/2026
+- Logo A.S. inserida no cabeçalho e favicon em PNG de alta resolução.
+- Card de estratégia nutricional atualizado para incluir nutrição esportiva e ortomolecular.
+- Texto do primeiro card ampliado com exames, avaliação, alimentação e treinamento.
+- Imagem do canal do YouTube atualizada com a captura do perfil enviada.
+- CTAs de contato configurados com mensagens de WhatsApp relacionadas à seção ou ao serviço.
+- Botões com cantos arredondados e acabamento translúcido, preservando a paleta.
+- Seção de avaliações criada antes das dúvidas frequentes, com acesso às avaliações públicas no Google.
+- Ícones e descrições dos links sociais do rodapé ampliados.
+- Aro 3D afinado e linha de separação superior do rodapé removida.
+
+IMPORTANTE SOBRE A SINCRONIZAÇÃO DAS AVALIAÇÕES:
+A seção já direciona para as avaliações públicas do Google, mas o Google não fornece automaticamente o texto das avaliações para um site estático apenas com um link. Para exibir novos comentários automaticamente em um carrossel, será necessário integrar a API oficial do Google Places/Business Profile (com configuração e credenciais próprias) ou um serviço de avaliações de terceiros. Nenhuma avaliação fictícia foi adicionada.
+
+Esta versão é local e não foi enviada ao GitHub ou à Vercel.
